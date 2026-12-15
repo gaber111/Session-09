@@ -6,6 +6,10 @@ Session 9 CSS layout exercise: rebuild the Facebook login screen with plain HTML
 
 A single page that reproduces the Facebook sign-in screen: the blue brand block with the logo and tagline on one side, and the white login card on the other. The layout is built with Flexbox and the card contains the email/password fields, the login button, the "Forgotten password?" link and a divider above the "Create new account" button.
 
+## Screenshot
+
+![Session 09 page](screenshot.jpg)
+
 ## Tech used
 
 HTML5, CSS3 (Flexbox). No framework, no JavaScript.
