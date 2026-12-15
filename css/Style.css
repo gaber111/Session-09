@@ -100,3 +100,51 @@ body {
 }
 
 /* end header home section */
+
+/* =========================================================
+   Responsive fixes - added after the session was handed in.
+   Everything above this block is unchanged on desktop; these
+   rules only apply below 768px, where the two floated halves
+   do not fit side by side.
+   ========================================================= */
+@media (max-width: 767.98px) {
+    .header-home {
+        width: 100%;
+        margin-top: 24px;
+        padding: 0 18px;
+        box-sizing: border-box;
+    }
+
+    .left-side,
+    .right-side {
+        float: none;
+        width: 100%;
+    }
+
+    .left-side {
+        text-align: center;
+    }
+
+    .left-side img {
+        max-width: 100%;
+        height: auto;
+        margin-top: 10px;
+    }
+
+    .left-side p {
+        margin-left: 0;
+        font-size: 16px;
+    }
+
+    .right-side form {
+        width: 100%;
+        margin-top: 24px;
+        box-sizing: border-box;
+    }
+
+    .right-side input,
+    .right-side input[type="submit"] {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
